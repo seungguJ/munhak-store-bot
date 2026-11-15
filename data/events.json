@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-09T06:30:14+09:00",
+  "updated_at": "2026-11-16T06:29:47+09:00",
   "events": [
     {
       "id": "web-incheon-mens-choir-58th-2026",
@@ -46,7 +46,7 @@
         "19:30",
         "17:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
