@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T06:34:58+09:00",
+  "updated_at": "2026-11-30T06:34:41+09:00",
   "events": [
     {
       "id": "web-incheon-mens-choir-58th-2026",
@@ -116,7 +116,7 @@
       "show_times": [
         "11:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -150,7 +150,7 @@
       "show_times": [
         "19:30"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -186,7 +186,7 @@
         "14:00",
         "16:30"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -416,6 +416,42 @@
       ],
       "first_seen": "2026-10-26",
       "last_changed": "2026-10-26"
+    },
+    {
+      "id": "web-coffee-concert-x-jung-taechun-2026-incheon",
+      "title": "2026 커피콘서트 Ⅹ. 정태춘 박은옥 <사랑하는 이에게>",
+      "category": "concert",
+      "venue_id": "incheon-arts",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "show_times": [
+        "14:00"
+      ],
+      "status": "scheduled",
+      "popularity": {
+        "sold_out": false,
+        "extra_shows": false,
+        "evidence": [
+          "세계타임즈(11/26): 12/16 14:00 인천문화예술회관 소공연장, 전석 1만5천원",
+          "NOL티켓 상품페이지(11/30 확인): 예매대기, 소공연장 60분. 좌석 수·잔여석 정보 없음"
+        ]
+      },
+      "crowd_estimate": {
+        "fill_rate": 0.5,
+        "per_day": 750
+      },
+      "grade_adjust": 0,
+      "peak_hours": [
+        "13:00-14:00 입장",
+        "15:00 공연 종료 직후"
+      ],
+      "sources": [
+        "https://gyeongnam.thesegye.com/news/view/1065579185745351",
+        "https://nol.yanolja.com/ticket/products/26015839"
+      ],
+      "first_seen": "2026-11-30",
+      "last_changed": "2026-11-30",
+      "grade": "C"
     },
     {
       "id": "web-gwanghwamun-yeonga-2026-incheon",
