@@ -1,40 +1,6 @@
 {
-  "updated_at": "2026-11-30T06:34:41+09:00",
+  "updated_at": "2026-12-07T06:33:58+09:00",
   "events": [
-    {
-      "id": "web-incheon-mens-choir-58th-2026",
-      "title": "인천남성합창단 창단 55주년 제58회 정기연주회",
-      "category": "concert",
-      "venue_id": "incheon-arts",
-      "start": "2026-11-05",
-      "end": "2026-11-05",
-      "show_times": [
-        "19:30"
-      ],
-      "status": "done",
-      "popularity": {
-        "sold_out": false,
-        "extra_shows": false,
-        "evidence": [
-          "인천문화예술회관 공연목록(11/2 확인): 11/5 19:30 대공연장. 잔여석 정보 없음"
-        ]
-      },
-      "crowd_estimate": {
-        "fill_rate": 0.5,
-        "per_day": 750
-      },
-      "grade_adjust": 0,
-      "peak_hours": [
-        "18:30-19:30 입장",
-        "공연 종료 직후 귀가"
-      ],
-      "sources": [
-        "https://www.incheon.go.kr/art/ART010103/view?resveProgrmSeCode=C&resveGroupSn=5&progrmSn=10915"
-      ],
-      "first_seen": "2026-11-02",
-      "last_changed": "2026-11-02",
-      "grade": "C"
-    },
     {
       "id": "web-incheon-dance-93rd-meonnun-2026",
       "title": "인천시립무용단 제93회 정기공연 <먼 눈>",
@@ -220,7 +186,7 @@
       "show_times": [
         "11:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -256,7 +222,7 @@
         "18:30",
         "19:30"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -290,7 +256,7 @@
       "show_times": [
         "14:30"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
