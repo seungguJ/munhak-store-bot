@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:33:58+09:00",
+  "updated_at": "2026-12-14T06:34:47+09:00",
   "events": [
     {
       "id": "web-incheon-dance-93rd-meonnun-2026",
@@ -291,7 +291,7 @@
       "show_times": [
         "18:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -325,7 +325,7 @@
       "show_times": [
         "19:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -359,7 +359,7 @@
       "show_times": [
         "18:00"
       ],
-      "status": "scheduled",
+      "status": "done",
       "popularity": {
         "sold_out": false,
         "extra_shows": false,
@@ -417,6 +417,43 @@
       ],
       "first_seen": "2026-11-30",
       "last_changed": "2026-11-30",
+      "grade": "C"
+    },
+    {
+      "id": "web-incheon-dance-dancers-playlist-2026",
+      "title": "인천시립무용단 기획공연 <Dancer's Playlist>",
+      "category": "concert",
+      "venue_id": "incheon-arts",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "show_times": [
+        "19:30",
+        "16:00"
+      ],
+      "status": "scheduled",
+      "popularity": {
+        "sold_out": false,
+        "extra_shows": false,
+        "evidence": [
+          "경기신문(8/26): 인천문화예술회관 하반기 라인업에 시립무용단 스튜디오형 기획 'Dancer's playlist' 12/18~19",
+          "THE인천(11/28): 12/18 19:30, 12/19 16:00, 회관 내 시립무용단 스튜디오1, 전석 1만원. 좌석 수·잔여석 정보 없음(스튜디오라 소규모)"
+        ]
+      },
+      "crowd_estimate": {
+        "fill_rate": 0.5,
+        "per_day": 750
+      },
+      "grade_adjust": 0,
+      "peak_hours": [
+        "공연 시작 1시간 전 입장",
+        "공연 종료 직후 귀가"
+      ],
+      "sources": [
+        "https://www.theicn.co.kr/news/articleView.html?idxno=12059",
+        "https://www.kgnews.co.kr/news/article.html?no=909061"
+      ],
+      "first_seen": "2026-12-14",
+      "last_changed": "2026-12-14",
       "grade": "C"
     },
     {
